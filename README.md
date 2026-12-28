@@ -1,6 +1,7 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:0EA5E9,100:22C55E&height=240&section=header&text=LAKPA%20SHERPA&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Network%20Engineer%20%7C%20IT%20Support%20Technician&descAlignY=58&descSize=20" width="100%"/>
+        <p align="center">
+  <img src="./readme_ko_lagi_centered.svg" alt="Lakpa Sherpa - Aspiring Network Engineer | IT Support Technician" width="100%">
+</p>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1100&color=22C55E&center=true&vCenter=true&width=880&lines=%24+show+ip+interface+brief;Building+and+troubleshooting+LANs;Routing+%7C+Switching+%7C+Linux+%7C+Python;From+first-line+support+to+network+engineering" />
 
