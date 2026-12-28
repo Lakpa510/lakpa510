@@ -1,7 +1,10 @@
 <div align="center">
         <p align="center">
-  <img src="./readme_ko_lagi_centered.svg" alt="Lakpa Sherpa - Aspiring Network Engineer | IT Support Technician" width="100%">
+  <img src="readme_ko_lagi_centered.svg" alt="Lakpa Sherpa" width="100%">
 </p>
+    <!---    <p align="center">
+  <img src="./readme_ko_lagi_centered.svg" alt="Lakpa Sherpa - Aspiring Network Engineer | IT Support Technician" width="100%">
+</p> ---!>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1100&color=22C55E&center=true&vCenter=true&width=880&lines=%24+show+ip+interface+brief;Building+and+troubleshooting+LANs;Routing+%7C+Switching+%7C+Linux+%7C+Python;From+first-line+support+to+network+engineering" />
 
