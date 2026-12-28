@@ -59,6 +59,9 @@ A good network is not just connected. It is **segmented, documented, secure, and
 | **Linux Networking Roadmap** | Static IP, routing, DNS with `dig`, traceroute variants, ports & sockets | In progress |
 | **Python for Network Automation** | Data structures, functions, and device-status logic for CCNA automation | In progress |
 | **LAN & CCTV Deployments** | LAN/IP configuration, Windows file sharing, CCTV installation with remote monitoring for real clients | Field work |
+| **[Layer 2 VLAN Switching Lab](https://github.com/Lakpa510/switch-L2-study_note)** | Dual-stack IPv4/IPv6, VLANs, access ports, voice VLAN, 802.1Q trunk, native VLAN, pruning, native-VLAN mismatch, port security, Wireshark captures |
+| **[Three Router Static Lab](https://github.com/Lakpa510/Three_Router_Static_Lab)** | Three-router enterprise topology, VLAN segmentation, Router-on-a-Stick, serial WAN, static/default routing, route summarization, VoIP |
+| **[Spanning Tree Protocol Study Lab](https://github.com/Lakpa510/Spanning-Tree-Protocol-Study-Lab)** | Root Bridge election, port roles/states, Rapid STP, PortFast |
 
 ## 💼 Field Experience
 
@@ -105,7 +108,7 @@ IT Support Technician ──► Network Assistant ──► Linux Network Engine
                               training               automation
 ```
 
-**Next hops:** finish the Linux networking roadmap, publish Python automation scripts, and document PnetLab topologies here on GitHub.
+**Next hops:** publish the PnetLab enterprise labs (OSPF, EIGRP, HSRP, NAT/ACL) as documented repositories, finish the Linux networking roadmap, and publish Python automation scripts.
 
 ---
 
