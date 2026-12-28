@@ -123,6 +123,6 @@ Talk to me about **networks, Linux, IT support, or automation**.
 <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,55:0EA5E9,100:0B1220&height=100&section=footer" width="100%"/>
+<img src="./background-mesh.svg" alt="footer" width="100%"/>
 
 </div>
