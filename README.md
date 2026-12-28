@@ -31,7 +31,7 @@ Interface: up | Protocol: up | Next hop: Network Assistant role
 
 <div align="center">
 
-<img src="./assets/topology.gif" width="680" alt="Network topology designed by Lakpa Sherpa: Internet through a router running NAT, ACL and OSPF/EIGRP, into a core switch running STP, VLANs and port security. VLAN 10 for users, VLAN 20 for CCTV cameras, and VLAN 30 for servers."/>
+<img src="./topology.gif" width="680" alt="Network topology designed by Lakpa Sherpa: Internet through a router running NAT, ACL and OSPF/EIGRP, into a core switch running STP, VLANs and port security. VLAN 10 for users, VLAN 20 for CCTV cameras, and VLAN 30 for servers."/>
 
 *My topology: users in VLAN 10, CCTV in VLAN 20, servers in VLAN 30 — segmented at the switch, controlled at the router.*
 
