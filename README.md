@@ -29,7 +29,7 @@ lakpa@network:~$ show status
 Interface: up | Protocol: up | Next hop: Network Assistant role
 ```
 
-## 🛰️ How I Think About a Network
+## How I Think About a Network
 
 <div align="center">
 
@@ -41,7 +41,7 @@ Interface: up | Protocol: up | Next hop: Network Assistant role
 
 A good network is not just connected. It is **segmented, documented, secure, and easy to troubleshoot** when something breaks at 2 a.m.
 
-## 🧭 Core Stack
+## Core Stack
 
 | Domain | What I work with |
 |---|---|
@@ -53,7 +53,7 @@ A good network is not just connected. It is **segmented, documented, secure, and
 | **Linux** | Linux Mint networking: interfaces, routes, DNS, connectivity troubleshooting |
 | **Automation** | Python for CCNA network automation *(learning)* |
 
-## 🧪 Labs & Projects
+## Labs & Projects
 
 | Lab / Project | What it covers | Status |
 |---|---|---|
@@ -64,8 +64,9 @@ A good network is not just connected. It is **segmented, documented, secure, and
 | **[Layer 2 VLAN Switching Lab](https://github.com/Lakpa510/switch-L2-study_note)** | Dual-stack IPv4/IPv6, VLANs, access ports, voice VLAN, 802.1Q trunk, native VLAN, pruning, native-VLAN mismatch, port security, Wireshark captures |
 | **[Three Router Static Lab](https://github.com/Lakpa510/Three_Router_Static_Lab)** | Three-router enterprise topology, VLAN segmentation, Router-on-a-Stick, serial WAN, static/default routing, route summarization, VoIP |
 | **[Spanning Tree Protocol Study Lab](https://github.com/Lakpa510/Spanning-Tree-Protocol-Study-Lab)** | Root Bridge election, port roles/states, Rapid STP, PortFast |
+| **[SSH Remote Access Lab — Linux Mint & Windows 11](https://github.com/Lakpa510/ssh-linux-mint-windows11-lab)** | OpenSSH server setup, password & Ed25519 key authentication, key removal, password-only SSH configuration, SCP file transfer |
 
-## 💼 Field Experience
+## Field Experience
 
 **Network & Hardware Technician — B-Tech IT Solution, Myagdi, Nepal**  
 *May 2026 – November 2026*
@@ -77,14 +78,14 @@ First-line support for individual and small business clients: LAN and IP configu
 
 Around seven years in public service: LAN and workstation troubleshooting, PC/printer repair, first-line citizen and staff support, citizen record digitisation, inventory logs, official reporting, and training new staff.
 
-## 🎓 Training
+## Training
 
 - **CCNA Bootcamp** — 200 hours: routing, switching, VLANs, OSPF, EIGRP, ACLs, NAT
 - **CompTIA Network+ Bootcamp** — 73+ hours: networking concepts, implementation, operations, troubleshooting
 - **Computer Hardware Basics** — Cisco NetAcad
 - **Networking Fundamentals Workshop** — 3-day practical training
 
-## 🛠️ Toolbox
+## Toolbox
 
 <p align="center">
 
@@ -101,7 +102,7 @@ Around seven years in public service: LAN and workstation troubleshooting, PC/pr
 
 </p>
 
-## 🛣️ Current Route
+## Current Route
 
 ```text
 IT Support Technician ──► Network Assistant ──► Linux Network Engineer
@@ -116,7 +117,7 @@ IT Support Technician ──► Network Assistant ──► Linux Network Engine
 
 <div align="center">
 
-### 🤝 Let's Connect
+### Let's Connect
 
 Talk to me about **networks, Linux, IT support, or automation**.
 
